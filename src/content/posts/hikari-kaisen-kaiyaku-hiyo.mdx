@@ -7,6 +7,19 @@ programs: ['au_hikari_globalcast']
 draft: false
 ---
 
+import { Image } from 'astro:assets';
+import illustration from '../../assets/posts/hikari-kaisen-kaiyaku-hiyo.png';
+
+<Image
+  src={illustration}
+  alt="Wi-Fiルーターの横で、請求明細の2項目を虫眼鏡で確認しているイラスト"
+  widths={[480, 760, 1200, 1520]}
+  sizes="(max-width: 760px) calc(100vw - 32px), 728px"
+  format="webp"
+  loading="eager"
+  style="display: block; width: 100%; height: auto; border-radius: 8px;"
+/>
+
 光回線を乗り換えようとすると、いまの契約をやめるのにいくらかかるのかが気になります。会員ページで解約金がかからない月を見つけても、工事費の分割払いが残っていれば、解約後に請求される場合があります。引っ越し先で別の回線を使う予定なら、退去日が決まった段階で費用の内訳を調べておきましょう。
 
 > **この記事のポイント**
