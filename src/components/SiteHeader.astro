@@ -1,0 +1,98 @@
+---
+import '@fontsource/zen-maru-gothic/900.css';
+import { SITE } from '../data/site';
+
+const onHome = Astro.url.pathname === '/';
+const onAbout = Astro.url.pathname === '/about/';
+---
+
+<header class="site-header">
+  <div class="wrap header-content">
+    <div>
+      <a class="wordmark" href="/">
+        <span class="brand-mark" aria-hidden="true">浮</span>
+        <span>{SITE.name}</span>
+      </a>
+      <p class="tagline">{SITE.tagline}</p>
+    </div>
+    <nav aria-label="メインメニュー">
+      <a href={onHome ? '#latest-posts' : '/#latest-posts'}>記事一覧</a>
+      <a href="/about/" aria-current={onAbout ? 'page' : undefined}>運営者情報</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    background: linear-gradient(115deg, color-mix(in srgb, var(--accent) 12%, var(--bg)), var(--bg));
+    border-bottom: 1px solid var(--line);
+  }
+
+  .header-content {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    justify-content: space-between;
+    gap: 0.6rem 1.25rem;
+    padding-block: clamp(1rem, 3vw, 1.65rem);
+  }
+
+  .wordmark {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.52em;
+    color: var(--fg);
+    font-family: 'Zen Maru Gothic', system-ui, sans-serif;
+    font-size: clamp(1.4rem, 4.8vw, 2.25rem);
+    font-weight: 900;
+    line-height: 1.25;
+    text-decoration: none;
+  }
+
+  .brand-mark {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 1.53em;
+    height: 1.53em;
+    border-radius: 28%;
+    background: var(--accent);
+    color: var(--accent-ink);
+    font-size: 0.83em;
+  }
+
+  .tagline {
+    margin: 0.45rem 0 0;
+    color: var(--muted);
+    font-size: 0.875rem;
+    line-height: 1.55;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 0.85rem;
+  }
+
+  nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--fg);
+    font-size: 0.875rem;
+    font-weight: 700;
+    text-decoration: none;
+    text-underline-offset: 0.3em;
+  }
+
+  nav a:hover,
+  nav a[aria-current='page'] {
+    text-decoration: underline;
+  }
+
+  a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+    border-radius: 3px;
+  }
+</style>

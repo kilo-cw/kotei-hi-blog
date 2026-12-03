@@ -7,7 +7,7 @@ const fmt = (d: Date) => d.toLocaleDateString('ja-JP', { timeZone: 'Asia/Tokyo' 
 ---
 <Base>
   <p>毎月かならず出ていく「固定費」。ひとつ見直すだけで、毎月ちょっとずつ家計が浮きます。このブログでは、ガス・スマホ・ネット・保険を一つずつ取り上げて、見直し方を具体的にまとめています。</p>
-  <h2>新着記事</h2>
+  <h2 id="latest-posts">新着記事</h2>
   {posts.length === 0 && <p class="meta">記事を準備中です。</p>}
   <ul class="post-list">
     {posts.map((p) => (
