@@ -10,6 +10,7 @@
 | 6 | 未投稿 | 引っ越しのネット手続き、いつ何する？ | hikkoshi-net-tetsuzuki | `images/06-hikkoshi-net/` |
 | 7 | 未投稿 | 格安SIMへの乗り換え手順 | kakuyasu-sim-norikae-tejun | `images/07-sim-norikae/` |
 | 8 | 未投稿 | FP無料相談の上手な使い方 | fp-muryo-soudan | `images/08-fp-soudan/` |
+| 9 | 未投稿 | 光回線の解約費用、どう調べる？ | hikari-kaisen-kaiyaku-hiyo | `images/09-hikari-kaiyaku/` |
 
 ## 画像の作り方
 Canvaの自動生成は文字が重なるため使わない。スライドの文言を `posts/<番号-テーマ>.json` に書き、次で生成する（1080×1350のPNG）。
