@@ -8,6 +8,8 @@
 | 4 | 未投稿 | プロパンガスの値上げ通知が届いたら？ | propane-neage-tsuchi | `images/04-propane-neage/` |
 | 5 | 未投稿 | プロパンガス会社の切り替え方 | propane-gas-kirikae | `images/05-propane-kirikae/` |
 | 8 | 未投稿 | FP無料相談の上手な使い方 | fp-muryo-soudan | `images/08-fp-soudan/` |
+| 7 | 未投稿 | 格安SIMへの乗り換え手順 | kakuyasu-sim-norikae-tejun | `images/07-sim-norikae/` |
+| 6 | 未投稿 | 引っ越しのネット手続き、いつ何する？ | hikkoshi-net-tetsuzuki | `images/06-hikkoshi-net/` |
 
 ## 画像の作り方
 Canvaの自動生成は文字が重なるため使わない。スライドの文言を `posts/<番号-テーマ>.json` に書き、次で生成する（1080×1350のPNG）。
